@@ -1,9 +1,0 @@
-services:
-  frontend:
-    build: .
-    ports:
-      - "8080:80"
-    restart: unless-stopped
-  # When the team adds a Node/Express API and a database,
-  # add them here as separate services (backend, mongo) and
-  # point the frontend at the API URL.
