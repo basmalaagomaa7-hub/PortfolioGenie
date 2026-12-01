@@ -1,0 +1,124 @@
+/* ============================================================
+   TemplateTwo.css - "Minimal" template
+   Every class starts with "t2-". Change the colors/font in the
+   first block to restyle the whole template.
+   ============================================================ */
+
+.t2 {
+  /* ---- Easy-to-change colors and font ---- */
+  --t2-background: #fdfcfa;
+  --t2-text: #222222;
+  --t2-muted: #6b6b6b;
+  --t2-line: #dddad3;
+  --t2-link: #1d4e89;
+  --t2-font: Georgia, "Times New Roman", serif;
+
+  background: var(--t2-background);
+  color: var(--t2-text);
+  font-family: var(--t2-font);
+  line-height: 1.7;
+  min-height: 100%;
+  padding: 64px 24px;
+}
+
+.t2 *,
+.t2 *::before,
+.t2 *::after {
+  box-sizing: border-box;
+}
+
+/* One narrow column keeps lines short and easy to read */
+.t2-page {
+  margin: 0 auto;
+  max-width: 680px;
+}
+
+/* ---------- Header ---------- */
+.t2-header {
+  margin-bottom: 48px;
+}
+
+.t2-header h1 {
+  font-size: 2.8rem;
+  font-weight: normal;
+  letter-spacing: -0.5px;
+  line-height: 1.15;
+  margin: 0 0 8px;
+}
+
+.t2-title {
+  color: var(--t2-muted);
+  font-size: 1.25rem;
+  margin: 0 0 16px;
+}
+
+.t2-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 0;
+}
+
+.t2 a {
+  color: var(--t2-link);
+}
+
+/* ---------- Sections ---------- */
+.t2-section {
+  border-top: 1px solid var(--t2-line);
+  padding: 28px 0;
+}
+
+.t2-section h2 {
+  font-size: 1.3rem;
+  font-weight: normal;
+  font-style: italic;
+  margin: 0 0 16px;
+}
+
+.t2-section p {
+  margin: 0 0 8px;
+}
+
+/* ---------- Items (projects, jobs, schools) ---------- */
+.t2-item {
+  margin-bottom: 24px;
+}
+
+.t2-item:last-child {
+  margin-bottom: 0;
+}
+
+.t2-item h3 {
+  font-size: 1.1rem;
+  margin: 0 0 4px;
+}
+
+.t2-small {
+  color: var(--t2-muted);
+  font-size: 0.95rem;
+}
+
+/* ============================================================
+   Responsive: tablets and phones
+   ============================================================ */
+@media (max-width: 768px) {
+  .t2 {
+    padding: 40px 20px;
+  }
+  .t2-header h1 {
+    font-size: 2.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .t2 {
+    padding: 28px 16px;
+  }
+  .t2-header h1 {
+    font-size: 1.9rem;
+  }
+  .t2-title {
+    font-size: 1.1rem;
+  }
+}
