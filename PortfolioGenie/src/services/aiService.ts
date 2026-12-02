@@ -6,9 +6,6 @@ import type { AboutMeInput, ProjectInput, Prompt } from "./prompts";
  * The key and model are read from the .env file (see .env.example).
  * To use another AI provider, change only the askAI function.
  *
- * Note: a key used in the browser can be seen by anyone who opens the site.
- * This is fine for a course project. A real product would call the AI
- * from a small backend server instead.
  */
 
 const API_KEY = import.meta.env.VITE_GEMINI_API_KEY as string | undefined;
