@@ -1,0 +1,108 @@
+.profile-form {
+  max-width: 760px;
+  margin: 1.5rem auto 3rem;
+  padding: 2rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.form-title { margin-bottom: 1.5rem; }
+.profile-form .steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: .6rem;
+  margin: 0 0 2rem;
+  padding: 0;
+}
+.profile-form .step {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  color: var(--muted);
+  font-size: .82rem;
+}
+.step-number {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  border-radius: 50%;
+  background: #e8e8f4;
+  color: var(--ink);
+  font-weight: 700;
+}
+.profile-form .step.current .step-number,
+.profile-form .step.done .step-number {
+  background: var(--primary);
+  color: white;
+}
+.profile-form .step.current { color: var(--primary); font-weight: 700; }
+.profile-form h3 { margin: 1.5rem 0 1rem; font-size: 1.15rem; }
+.profile-form .field input,
+.profile-form .field textarea {
+  width: 100%;
+  padding: .7rem .8rem;
+  border: 1.5px solid var(--line);
+  border-radius: 8px;
+  font: inherit;
+  color: var(--ink);
+  background: #fff;
+}
+.profile-form .field textarea { resize: vertical; }
+.profile-form .field input:focus,
+.profile-form .field textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+.profile-form .block {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fafbfc;
+}
+.profile-form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.profile-form .btn-add,
+.profile-form .btn-ai,
+.profile-form .btn-remove,
+.profile-form .btn-main,
+.profile-form .btn-plain {
+  border: 0;
+  border-radius: 8px;
+  padding: .65rem 1rem;
+  font: 600 .95rem var(--font-body);
+  cursor: pointer;
+}
+.profile-form .btn-add { color: var(--primary); background: #e8f1f0; margin: .2rem 0 1rem; }
+.profile-form .btn-ai { color: var(--ink); background: var(--accent); margin-top: .6rem; }
+.profile-form .btn-ai:disabled { opacity: .6; cursor: not-allowed; }
+.profile-form .hint { color: var(--muted); font-size: .85rem; margin: .4rem 0 0; }
+.profile-form .ai-suggestion {
+  margin-top: .8rem;
+  padding: 1rem;
+  border: 1.5px dashed var(--primary);
+  border-radius: 10px;
+  background: #f3f9f8;
+}
+.profile-form .ai-suggestion p { margin: 0 0 .6rem; }
+.profile-form .ai-label { font-weight: 700; color: var(--primary); font-size: .85rem; }
+.profile-form .ai-actions { display: flex; gap: .6rem; }
+.profile-form .btn-remove { color: var(--error); background: #fdecea; }
+.profile-form .buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+.profile-form .btn-main { background: var(--primary); color: white; }
+.profile-form .btn-plain { background: #eef1f3; color: var(--ink); }
+.profile-form .error { color: var(--error); font-size: .88rem; margin: .3rem 0 0; }
+@media (max-width: 600px) {
+  .profile-form { padding: 1.1rem; margin: 1rem; }
+  .profile-form .steps { grid-template-columns: repeat(2, 1fr); }
+  .profile-form .row { grid-template-columns: 1fr; gap: 0; }
+  .step-name { font-size: .75rem; }
+}
