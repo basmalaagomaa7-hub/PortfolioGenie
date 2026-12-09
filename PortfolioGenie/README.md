@@ -33,10 +33,8 @@ For this version, account and portfolio information are saved in the browser's l
 
 ## Team parts
 - Member 1: Home, registration, login, account, and protected routes.
-- Member 2: Multi-step profile form.
+- Member 2: Multi-step profile form and AI features (`src/services/aiService.ts`, `prompts.ts`, `githubService.ts`, `src/hooks/useAI.ts`).
 - Member 3: Three portfolio templates and template selector.
-- Member 4: AI features (`src/services/aiService.ts`, `prompts.ts`, `githubService.ts`, `src/hooks/useAI.ts`).
-- Member 5: Connecting the form, templates, and preview page.
 
 ## How the AI part works
 - **Upload CV** (first step): the user uploads a PDF CV, the AI reads it and fills the form. The form then lists what was not found, and the user checks and completes everything.
