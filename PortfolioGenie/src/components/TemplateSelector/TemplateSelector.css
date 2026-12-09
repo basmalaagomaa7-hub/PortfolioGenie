@@ -1,0 +1,169 @@
+/* ============================================================
+   TemplateSelector.css
+   Every class starts with "ts-". Colors are in the first block.
+   ============================================================ */
+
+.ts {
+  --ts-border: #d5d9e0;
+  --ts-selected: #4f46e5;
+  --ts-selected-bg: #eef2ff;
+  --ts-text: #1f2937;
+  --ts-muted: #6b7280;
+  --ts-font: "Segoe UI", Roboto, Arial, sans-serif;
+
+  font-family: var(--ts-font);
+  color: var(--ts-text);
+}
+
+.ts *,
+.ts *::before,
+.ts *::after {
+  box-sizing: border-box;
+}
+
+/* Cards sit in a row; they wrap to the next row on small screens */
+.ts-list {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.ts-card {
+  background: #ffffff;
+  border: 2px solid var(--ts-border);
+  border-radius: 12px;
+  color: inherit;
+  cursor: pointer;
+  display: flex; /* stack thumbnail and text from the top */
+  flex-direction: column;
+  font-family: inherit;
+  justify-content: flex-start;
+  padding: 12px;
+  text-align: left;
+}
+
+.ts-card:hover {
+  border-color: var(--ts-selected);
+}
+
+.ts-card:focus-visible {
+  outline: 3px solid var(--ts-selected);
+  outline-offset: 2px;
+}
+
+/* Selected card gets a thick colored border and a tinted background */
+.ts-card-selected {
+  background: var(--ts-selected-bg);
+  border-color: var(--ts-selected);
+}
+
+.ts-info h3 {
+  font-size: 1.1rem;
+  margin: 12px 0 4px;
+}
+
+.ts-info p {
+  color: var(--ts-muted);
+  font-size: 0.9rem;
+  margin: 0 0 8px;
+}
+
+.ts-badge {
+  background: var(--ts-selected);
+  border-radius: 999px;
+  color: #ffffff;
+  display: inline-block;
+  font-size: 0.8rem;
+  padding: 2px 12px;
+}
+
+/* ============================================================
+   Thumbnails: tiny drawings made only with CSS boxes.
+   Each template id gets its own layout.
+   ============================================================ */
+.ts-thumb {
+  background: #f1f5f9;
+  border: 1px solid var(--ts-border);
+  border-radius: 8px;
+  height: 120px;
+  overflow: hidden;
+  position: relative;
+}
+
+.ts-block {
+  position: absolute;
+}
+
+/* --- modern: dark header + three cards --- */
+.ts-thumb-modern .ts-block-a {
+  background: #1e293b;
+  height: 40px;
+  left: 0;
+  right: 0;
+  top: 0;
+}
+.ts-thumb-modern .ts-block-b,
+.ts-thumb-modern .ts-block-c,
+.ts-thumb-modern .ts-block-d {
+  background: #ffffff;
+  border-radius: 4px;
+  height: 50px;
+  top: 56px;
+  width: 28%;
+}
+.ts-thumb-modern .ts-block-b { left: 4%; }
+.ts-thumb-modern .ts-block-c { left: 36%; }
+.ts-thumb-modern .ts-block-d { left: 68%; }
+
+/* --- minimal: white page with a few lines of text --- */
+.ts-thumb-minimal {
+  background: #fdfcfa;
+}
+.ts-thumb-minimal .ts-block-a {
+  background: #333333;
+  height: 8px;
+  left: 25%;
+  top: 18px;
+  width: 40%;
+}
+.ts-thumb-minimal .ts-block-b,
+.ts-thumb-minimal .ts-block-c,
+.ts-thumb-minimal .ts-block-d {
+  background: #cfcac0;
+  height: 5px;
+  left: 25%;
+  width: 50%;
+}
+.ts-thumb-minimal .ts-block-b { top: 44px; }
+.ts-thumb-minimal .ts-block-c { top: 60px; }
+.ts-thumb-minimal .ts-block-d { top: 76px; width: 35%; }
+
+/* --- creative: colored sidebar + content lines --- */
+.ts-thumb-creative {
+  background: #fbf8f3;
+}
+.ts-thumb-creative .ts-block-a {
+  background: #1f3a3d;
+  bottom: 0;
+  left: 0;
+  top: 0;
+  width: 32%;
+}
+.ts-thumb-creative .ts-block-b {
+  background: #e4572e;
+  border-radius: 50%;
+  height: 22px;
+  left: 6%;
+  top: 14px;
+  width: 22px;
+}
+.ts-thumb-creative .ts-block-c,
+.ts-thumb-creative .ts-block-d {
+  background: #ffffff;
+  border-left: 4px solid #e4572e;
+  height: 30px;
+  left: 40%;
+  right: 6%;
+}
+.ts-thumb-creative .ts-block-c { top: 16px; }
+.ts-thumb-creative .ts-block-d { top: 62px; }
