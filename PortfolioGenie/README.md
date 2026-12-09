@@ -95,3 +95,4 @@ For this version, account and portfolio information are saved in the browser's l
 | UI/UX design | `design/UI_UX_DESIGN.pdf` |
 | Presentation | `presentation/` |
 | Infographic | `infographic/` |
+PortfolioGenie – A team project for creating personalized portfolios.
