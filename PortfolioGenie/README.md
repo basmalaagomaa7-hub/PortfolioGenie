@@ -93,19 +93,4 @@ For this version, account and portfolio information are saved in the browser's l
 | UI/UX design | `design/UI_UX_DESIGN.pdf` |
 | Presentation | `presentation/` |
 | Infographic | `infographic/` |
-PortfolioGenie – A team project for creating personalized portfolios.
-Project Contributors
 
-This project was developed collaboratively by a dedicated team of developers.
-
-PortfolioGenie
-
-An AI-powered portfolio builder designed to help users create professional portfolios with customizable templates and personalized content.
-
-Features:
-
-* User Authentication
-* Profile Management
-* Multiple Portfolio Templates
-* AI-Powered Content Generation
-* Live Portfolio Preview
